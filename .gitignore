@@ -1,0 +1,27 @@
+.venv/
+.ipynb_checkpoints/
+
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+.jupyter/
+.ipython/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
